@@ -94,7 +94,7 @@ biblioteca-clasica/
 
 ---
 
-## 🚀 Instalación Local (sin Docker)
+##  Instalación Local (sin Docker)
 
 ### 1. Clonar el repositorio
 
@@ -160,7 +160,7 @@ npm run dev
 
 ---
 
-## 🐳 Instalación con Docker (recomendado)
+## Instalación con Docker (recomendado)
 
 ```bash
 # Construir y arrancar todo con un solo comando
